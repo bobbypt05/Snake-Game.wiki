@@ -21,8 +21,20 @@ Formula for calculating the smoothed one way delay is given as follows:
 
 Where,<br>
 <i>d<sub>i</sub></i> is the one way delay of the packet with sequence number i.<br>
-<i>sd<sub>i</sub></i> is the smoothed one-way delay.
+<i>sd<sub>i</sub></i> is the smoothed one-way delay.<br>
 <a href="https://www.codecogs.com/eqnedit.php?latex=\gamma" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\gamma" title="\gamma" /></a> is the delay smoothing parameter.
+<br><br>
+
+Whenever smoothed one-way delay exceeds a threshold within the range of the minimum and maximum delay, indication of congestion is inferred by a TCP-LP. <br>
+![Smoothed One-Way Delay](https://github.com/crp987654321/Validating-the-TCP-LP-implementation-in-ns-3/blob/master/Images/cdectection.png)
+
+where, <br>
+<i>d<sub>min</sub></i> is minimum one-way packet delay.<br>
+<i>d<sub>max</sub></i> is maximum one-way packet delay.<br>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\delta" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\delta" title="\delta" /></a> is threshold parameter whith value between 0 and 1.
+
+
+
 
 
 
