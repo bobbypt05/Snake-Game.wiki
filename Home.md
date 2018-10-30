@@ -14,7 +14,7 @@ TCP-LP uses only-way packet delay for congestion indication. The goal of TCP-LP 
 presence of TCP traffic. To achieve this goal, it is necessary for TCP-LP to infer congestion earlier than TCP. , TCP-LP and TCP implicitly coordinate in a distributed manner to provide the desired priority levels. 
 ### Delay Threshold
 TCP-LP measures one-way packet delays and employs a simple delay threshold-based method for early inference of congestion.      
-TCP-LP obtains samples of one-way packet delays using the TCP timestamp option. Each TCP packet carries two four-byte timestamp fields. A TCP-LP sender timestamps one of these fields with its current clock value when it sends a data packet. On the other side, the receiver echoes back this timestamp value and in addition timestamps the ACK packet with its own current time. In this way, the TCP-LP sender measures one-way packet delays.
+TCP-LP obtains samples of one-way packet delays using the TCP timestamp option. Each TCP packet carries two four-byte timestamp fields. A TCP-LP sender timestamps one of these fields with its current clock value when it sends a data packet. On the other side, the receiver echoes back this timestamp value and in addition timestamps the ACK packet with its own current time. In this way, the TCP-LP sender measures one-way packet delays. <br>
 Formula for calculating the smoothed one way delay is given as follows:
 
 
