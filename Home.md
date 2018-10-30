@@ -16,7 +16,7 @@ presence of TCP traffic. To achieve this goal, it is necessary for TCP-LP to inf
 TCP-LP measures one-way packet delays and employs a simple delay threshold-based method for early inference of congestion.      
 TCP-LP obtains samples of one-way packet delays using the TCP timestamp option. Each TCP packet carries two four-byte timestamp fields. A TCP-LP sender timestamps one of these fields with its current clock value when it sends a data packet. On the other side, the receiver echoes back this timestamp value and in addition timestamps the ACK packet with its own current time. In this way, the TCP-LP sender measures one-way packet delays.
 Formula for calculating the smoothed one way delay is given as follows:
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sd<sub>i</sub> = (1 - <a href="https://www.codecogs.com/eqnedit.php?latex=\delta&space;\gamma&space;\gamma" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\delta&space;\gamma&space;\gamma" title="\delta \gamma \gamma" /></a> ) sd<sub>i-1</sub> + <a href="https://www.codecogs.com/eqnedit.php?latex=\delta&space;\gamma&space;\gamma" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\delta&space;\gamma&space;\gamma" title="\delta \gamma \gamma" /></a>d<sub>i</sub>  
+
 
 
 
